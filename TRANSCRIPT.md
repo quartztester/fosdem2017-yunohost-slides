@@ -1,4 +1,5 @@
 Language: fr (faster-whisper medium int8, VAD) — talk delivered in French
+English translation: TRANSCRIPT.en.md
 
 **[00:00.110]** Bonjour à tous, merci d'être ici.
 
